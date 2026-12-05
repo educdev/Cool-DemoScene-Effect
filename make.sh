@@ -1,0 +1,1 @@
+g++ main.cpp -O3 -ffast-math -march=native -fopenmp -lraylib -o papiro && ./papiro
